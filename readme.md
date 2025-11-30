@@ -5,7 +5,7 @@ This project demonstrates DOM manipulation, event handling, and basic game logic
 
 ---
 
-## Features
+## Featuresvfsfvfsvfdvdvdfbdgbgfbn
 
 - **Two-player gameplay** (O and X)
 - **Win detection** for both players
@@ -91,3 +91,4 @@ This project demonstrates DOM manipulation, event handling, and basic game logic
 ## License
 
 This project is open source and free to use for
+
